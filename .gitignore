@@ -1,3 +1,4 @@
 /djlogger/general.log
 /djlogger/security.log
 /djlogger/errors.log
+/.venv/
